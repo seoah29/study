@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>태아보험 - 소중한 생명을 위한 든든한 보장</title>
+    <meta name="description" content="태아보험으로 아이의 미래를 준비하세요. 전문 상담원이 맞춤형 보험 상품을 안내해드립니다.">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    소중한 생명을 위한<br>
+                    <span class="highlight">든든한 보장</span>
+                </h1>
+                <p class="hero-subtitle">
+                    태아보험으로 아이의 건강한 미래를 미리 준비하세요.<br>
+                    전문 상담원이 맞춤형 보험 상품을 안내해드립니다.
+                </p>
+                <div class="hero-benefits">
+                    <div class="benefit-item">
+                        <span class="benefit-icon">🛡️</span>
+                        <span>출생 전부터 보장</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">💰</span>
+                        <span>저렴한 보험료</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="benefit-icon">📞</span>
+                        <span>무료 전문 상담</span>
+                    </div>
+                </div>
+                <button class="cta-button" onclick="scrollToForm()">
+                    무료 상담 신청하기
+                </button>
+            </div>
+            <div class="hero-image">
+                <div class="image-placeholder">
+                    👶
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <h2 class="section-title">태아보험, 왜 필요할까요?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="card-icon">🤱</div>
+                    <h3>출생 전부터 보장</h3>
+                    <p>태아 시기부터 발생할 수 있는 다양한 위험에 대비하여 안전한 출산과 건강한 성장을 지원합니다.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="card-icon">💊</div>
+                    <h3>선천성 질환 보장</h3>
+                    <p>선천성 기형, 염색체 이상 등 태아 시기에 발생할 수 있는 질환에 대한 치료비를 보장합니다.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="card-icon">🏥</div>
+                    <h3>의료비 부담 경감</h3>
+                    <p>신생아 중환자실 입원, 수술비 등 예상치 못한 의료비 부담을 덜어드립니다.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="card-icon">📈</div>
+                    <h3>성장기 지원</h3>
+                    <p>성장기 질병, 상해에 대한 보장뿐만 아니라 교육비 지원까지 종합적으로 보장합니다.</p>
+                </div>
+            </div>
+            <div class="cta-center">
+                <button class="cta-button secondary" onclick="scrollToForm()">
+                    지금 바로 상담받기
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">고객 후기</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"임신 20주에 태아보험에 가입했는데, 아이가 태어나서 신생아 황달로 입원했을 때 보험금을 받을 수 있어서 정말 다행이었어요."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>김○○님</strong>
+                        <span>첫째 아이 엄마</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"상담받을 때 태아보험의 필요성을 자세히 설명해주셔서 이해하기 쉬웠고, 우리 가정에 맞는 상품을 추천해주셨어요."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>박○○님</strong>
+                        <span>둘째 임신 중</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"보험료가 생각보다 저렴해서 부담 없이 가입할 수 있었고, 아이의 미래를 미리 준비할 수 있어서 마음이 놓여요."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>이○○님</strong>
+                        <span>셋째 아이 아빠</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2 class="section-title">자주 묻는 질문</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>태아보험은 언제 가입하는 것이 좋나요?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>임신 22주 이전에 가입하시는 것을 권장합니다. 태아의 건강상태를 확인할 수 있는 정밀초음파 검사 전에 가입하시면 더 많은 혜택을 받으실 수 있습니다.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>태아보험 보험료는 얼마나 되나요?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>월 보험료는 보장 내용과 가입 금액에 따라 다르지만, 일반적으로 월 3만원~10만원 선에서 다양한 상품을 선택하실 수 있습니다.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>선천성 질환도 보장되나요?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>네, 태아보험의 가장 큰 장점 중 하나가 선천성 질환 보장입니다. 선천성 기형, 염색체 이상, 선천성 심장질환 등에 대한 치료비를 보장받으실 수 있습니다.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>무료 상담 신청</h2>
+                    <p>태아보험 전문 상담원이 고객님의 상황에 맞는 최적의 보험 상품을 안내해드립니다.</p>
+                    <ul class="contact-benefits">
+                        <li>✅ 무료 전문 상담</li>
+                        <li>✅ 맞춤형 상품 추천</li>
+                        <li>✅ 빠른 상담 연결</li>
+                        <li>✅ 개인정보 보호</li>
+                    </ul>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">이름 *</label>
+                            <input type="text" id="name" name="name" required placeholder="이름을 입력해주세요">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">전화번호 *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="010-1234-5678" pattern="[0-9]{3}-[0-9]{4}-[0-9]{4}">
+                        </div>
+                        <div class="form-group">
+                            <label for="babyAge">태아 나이 *</label>
+                            <select id="babyAge" name="babyAge" required>
+                                <option value="">태아 나이를 선택해주세요</option>
+                                <option value="8주 이하">8주 이하</option>
+                                <option value="9-12주">9-12주</option>
+                                <option value="13-16주">13-16주</option>
+                                <option value="17-20주">17-20주</option>
+                                <option value="21-24주">21-24주</option>
+                                <option value="25-28주">25-28주</option>
+                                <option value="29-32주">29-32주</option>
+                                <option value="33-36주">33-36주</option>
+                                <option value="37주 이상">37주 이상</option>
+                            </select>
+                        </div>
+                        <div class="privacy-notice">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="privacy" required>
+                                <span class="checkmark"></span>
+                                개인정보 수집 및 이용에 동의합니다. <a href="#" onclick="showPrivacyPolicy()">자세히 보기</a>
+                            </label>
+                        </div>
+                        <button type="submit" class="submit-button">
+                            무료 상담 신청하기
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>태아보험 상담센터</h3>
+                    <p>소중한 생명을 위한 든든한 보장</p>
+                </div>
+                <div class="footer-section">
+                    <h4>고객센터</h4>
+                    <p>📞 1588-0000</p>
+                    <p>🕐 평일 09:00 - 18:00</p>
+                </div>
+                <div class="footer-section">
+                    <h4>약관 및 정책</h4>
+                    <ul>
+                        <li><a href="#">이용약관</a></li>
+                        <li><a href="#">개인정보처리방침</a></li>
+                        <li><a href="#">보험약관</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 태아보험 상담센터. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>신청 완료!</h3>
+                <span class="close" onclick="closeModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p>상담 신청이 성공적으로 접수되었습니다.</p>
+                <p>빠른 시일 내에 전문 상담원이 연락드리겠습니다.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="/js/app.js"></script>
+</body>
+</html>
